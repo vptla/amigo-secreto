@@ -6,19 +6,19 @@ Um projeto divertido e prático para organizar sorteios entre amigos, familiares
 
 Você pode conferir a versão ao vivo e testar o sistema diretamente no navegador clicando no link abaixo:
 
-🔗 [Acessar o Challenge Amigo Secreto]([https://seulink.com](https://amigo-secreto-umber-six.vercel.app/))
+🔗 [Acessar o Challenge Amigo Secreto](https://amigo-secreto-umber-six.vercel.app/)
 
 
 Também é possível acessar o repositório do projeto no GitHub:
 
-🔗 [Ver no GitHub]((https://github.com/vptla/amigo-secreto))
+🔗 [Ver no GitHub](https://github.com/vptla/amigo-secreto)
 
 
 📋 Gerenciamento do Projeto (Kanban)
 
 Todo o desenvolvimento e progresso das tarefas foram organizados no quadro do Trello, permitindo acompanhar cada etapa do projeto:
 
-🔗 [Acessar o Kanban do Projeto]((https://trello.com/b/ShADAQOU/trello-challenge-amigo-secreto-pt))
+🔗 [Acessar o Kanban do Projeto](https://trello.com/b/ShADAQOU/trello-challenge-amigo-secreto-pt)
 
 
 ✨ Funcionalidades
